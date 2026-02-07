@@ -1,0 +1,6 @@
+# Ignore recorded sequences and caches
+sequence.json
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
